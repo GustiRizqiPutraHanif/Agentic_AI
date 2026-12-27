@@ -1,0 +1,26 @@
+# Environment & rahasia (jangan pernah di-commit)
+.env
+.env.*
+!.env.example
+
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Database & output runtime
+*.db
+*.db-shm
+*.db-wal
+libflow-ai/output/*.pdf
+
+# File materi dosen / besar (tidak ikut repo)
+CARA_INSTALL.md
+demo-libflow-ai.mp4
+Memahami Agentic AI.pdf
+Memahami Agentic AI.pptx
+RINGKASAN_KODE_PENTING.md
